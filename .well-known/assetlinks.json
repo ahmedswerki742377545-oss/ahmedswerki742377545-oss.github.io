@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.namaa.zakat",
+      "sha256_cert_fingerprints": [
+        "2C:B7:73:0F:45:1B:E3:DB:73:DE:1B:73:DD:A6:6A:41:13:19:82:B0:C9:53:38:A0:8E:A5:86:02:F6:36:C8:74"
+      ]
+    }
+  }
+]
